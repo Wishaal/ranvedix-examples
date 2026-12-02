@@ -1,0 +1,14 @@
+{
+  "name": "ranvedix-examples",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Examples for the Ranvedix Platform API: WhatsApp Cloud API onboarding for SaaS platforms.",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "onboard": "node onboard.mjs",
+    "webhooks": "node webhook-server.mjs",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
